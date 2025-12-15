@@ -1,0 +1,100 @@
+
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ================================
+# Virtual Environments
+# ================================
+venv/
+.env/
+.env/
+.venv/
+env/
+ENV/
+
+# ================================
+# FastAPI / Uvicorn / Gunicorn
+# ================================
+*.log
+logs/
+uvicorn.log
+gunicorn.log
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.local
+.env.production
+.env.development
+
+# ================================
+# LangChain / LangGraph
+# ================================
+# Cached graph states, checkpoints, or local artifacts
+.langgraph/
+langgraph_cache/
+langchain_cache/
+*.sqlite
+*.db
+
+# ================================
+# AI / Model Artifacts
+# ================================
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# ================================
+# Jupyter / Experiments
+# ================================
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ================================
+# Testing / Coverage
+# ================================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ================================
+# IDEs & Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# ================================
+# OS Files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Docker
+# ================================
+docker-compose.override.yml
+
+# ================================
+# Cache & Temp
+# ================================
+.cache/
+tmp/
+temp/
